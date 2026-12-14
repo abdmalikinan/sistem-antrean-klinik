@@ -45,7 +45,7 @@ static string kecilkanHuruf(string teks) {
 
 SistemAntrean::SistemAntrean() {
     front = NULL;
-    rear = NULL;
+    rear  = NULL;
     jumlahAntrean = 0;
 
     headRiwayat = NULL;
