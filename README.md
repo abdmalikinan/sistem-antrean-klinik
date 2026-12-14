@@ -2,11 +2,11 @@
 Aplikasi CLI berbasis C++ untuk mengelola antrean pasien klinik. Tugas Besar Praktikum Struktur Data, S1 Teknologi Informasi, Telkom University Kampus Jakarta.
 
 NAMA KELOMPOK ANGGOTA (25-02):
-Abdul Malik Isnan - 103062500143
-Bayu Dahri Al Bukhori - 103062500107
-Rafa Kiransyah Nurdin - 103062500045 
-Muhammad Rasydan Syafi - 103062500051 
-Chaylla Refa Zulfa Brilian - 103062500016 
+1. Abdul Malik Isnan - 103062500143
+2. Bayu Dahri Al Bukhori - 103062500107
+3. Rafa Kiransyah Nurdin - 103062500045 
+4. Muhammad Rasydan Syafi - 103062500051 
+5. Chaylla Refa Zulfa Brilian - 103062500016 
 
 *STRUKTUR DATA* 
 Priority Queue : Antrean aktif, diurutkan Darurat, Prioritas, lalu Reguler. Pasien dengan prioritas sama dilayani sesuai urutan datang.
