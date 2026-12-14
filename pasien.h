@@ -2,37 +2,24 @@
 #define PASIEN_H
 
 #include <string>
-
 using namespace std;
 
-enum JenisPoli {
-    POLI_UMUM = 1,
-    POLI_GIGI,
-    POLI_ANAK,
-    POLI_IGD
-};
-
-enum TingkatPrioritas {
-    DARURAT = 1,
-    PRIORITAS,
-    REGULER
-};
+// Kode Poli: 1 = Umum, 2 = Gigi, 3 = Anak, 4 = IGD
+// Kode Prioritas: 1 = Darurat, 2 = Prioritas (Lansia/Ibu Hamil), 3 = Reguler
 
 struct Pasien {
-    string nomorAntrean;
+    string noAntrean;
     string nama;
     int umur;
     string keluhan;
     int poli;
     int prioritas;
+    string jamDaftar;
     string status;
-    string waktuDaftar;
-    string waktuSelesai;
 };
 
-// Deklarasi fungsi bantu untuk label poli dan prioritas
-string namaPoli(int poli);
-string kodePoli(int poli);
-string namaPrioritas(int prioritas);
+string getNamaPoli(int kodePoli);
+string getKodePoli(int kodePoli);
+string getNamaPrioritas(int kodePrioritas);
 
 #endif
